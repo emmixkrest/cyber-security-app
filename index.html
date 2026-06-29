@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>IFYBUGSY Security Scanner</title>
+    <link rel="stylesheet" href="static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>IFYBUGSY CYBER SECURITY CENTER</h1>
+        <p class="subtitle">COMPUTER SECURITY SCANNER</p>
+      </header>
+
+      <form id="scannerForm">
+        <label>Employee Name
+          <input type="text" id="employee" required>
+        </label>
+
+        <label class="checkbox"><input type="checkbox" id="antivirus"> Antivirus Installed</label>
+        <label class="checkbox"><input type="checkbox" id="firewall"> Firewall Enabled</label>
+        <label class="checkbox"><input type="checkbox" id="updated"> Windows Updated</label>
+        <label class="checkbox"><input type="checkbox" id="mfa"> Multi-Factor Authentication (MFA) Enabled</label>
+        <label class="checkbox"><input type="checkbox" id="shared"> Shared Computer</label>
+
+        <label>Password
+          <input type="password" id="password" required>
+        </label>
+
+        <div class="actions">
+          <button type="submit">Run Scan</button>
+          <button type="button" id="resetBtn">Reset</button>
+        </div>
+      </form>
+
+      <section id="scannerOutput" class="hidden">
+        <div id="scanning">Scanning...</div>
+        <div id="report" class="report hidden">
+          <h2>SECURITY REPORT</h2>
+          <div class="report-grid">
+            <div><strong>Employee:</strong> <span id="r_employee"></span></div>
+            <div><strong>Antivirus Installed:</strong> <span id="r_antivirus"></span></div>
+            <div><strong>Firewall Enabled:</strong> <span id="r_firewall"></span></div>
+            <div><strong>Windows Updated:</strong> <span id="r_updated"></span></div>
+            <div><strong>Strong Password:</strong> <span id="r_strong"></span></div>
+            <div><strong>MFA Enabled:</strong> <span id="r_mfa"></span></div>
+            <div><strong>Shared Computer:</strong> <span id="r_shared"></span></div>
+            <div><strong>Security Score:</strong> <span id="r_score"></span></div>
+            <div><strong>Threat Level:</strong> <span id="r_threat"></span></div>
+            <div><strong>System Status:</strong> <span id="r_status"></span></div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <small>Local client-side scan — no data leaves your browser.</small>
+      </footer>
+    </div>
+    <script src="static/app.js"></script>
+  </body>
+</html>
